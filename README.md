@@ -170,3 +170,4 @@ APK появится в `source/app/build/outputs/apk/release/`.
 Используйте на свой страх и риск. Это неофициальный проект, он не связан с TikTok и ByteDance.
 
 Лицензия **MIT**, см. [LICENSE](LICENSE).
+---**Fork hozin-king:** sinkronisasi dengan upstream 4.5.0; fitur custom fork dipertahankan.
